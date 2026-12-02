@@ -1,0 +1,42 @@
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+*credentials*.json
+*secrets*.json
+*token*.txt
+config/private/
+**/wifi-config.txt
+**/wpa_supplicant.conf
+
+# Python / tooling
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+.cursor/cache/
+.vscode/.ropeproject/
+
+# Local / runtime files
+*.log
+*.db
+*.sqlite
+*.sqlite3
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+
+# Local large environments / OS images
+*.img
+*.iso
+node_modules/
